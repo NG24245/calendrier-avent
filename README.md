@@ -11,4 +11,4 @@ Ouvrez ensuite http://app-name:808X dans votre navigateur.
 ## Binôme
 
 - Élève 1 : Gylson Dan NGANGA
-- Élève 2 : Nahil Belalit
+- Élève 2 : Nahil BELALIT
